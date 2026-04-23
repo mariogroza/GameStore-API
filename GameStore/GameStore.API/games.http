@@ -1,0 +1,37 @@
+GET http://localhost:5134/Games
+
+###
+
+Get http://localhost:5134/Games/1
+
+###
+
+POST http://localhost:5134/Games
+Content-Type: application/json
+
+{
+    "name": "test",
+    "genreId": 1,
+    "price": 23.99,
+    "releaseDate": "2022-10-20"
+}
+
+###
+
+PUT http://localhost:5134/Games/2
+Content-Type: application/json
+
+{
+    "name": "hey siri abl qweqw",
+    "genreId": 1,
+    "price": 39.99,
+    "releaseDate": "2022-10-20"
+}
+
+###
+
+Delete http://localhost:5134/Games/1
+
+###
+
+GET http://localhost:5134/genres
